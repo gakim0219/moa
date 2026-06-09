@@ -1,0 +1,533 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		063EF0B8877B7B108C161490 /* MockQuoteProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6E9A52C8222F4EBD69A62ED /* MockQuoteProvider.swift */; };
+		3B85FEE4447CF8A69A377AE5 /* MOAApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A823A0711D3E1C6BD3AAEE3 /* MOAApp.swift */; };
+		4B397F57FC85FA90160DCB15 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 902C50FC36C045B47B647B4A /* HomeView.swift */; };
+		56CD5453AD4BE45FF216BBB3 /* MOAStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D058B29B5E879072FA7290E9 /* MOAStore.swift */; };
+		6E78F33FF267BA4B72611205 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F65B08985B964F72267F9F8D /* ContentView.swift */; };
+		7300A7E608E8D6C25DB0382A /* WealthCalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 943C27BAEB3B5D2A8DC9BD47 /* WealthCalculatorTests.swift */; };
+		781031C99032247FD5649E48 /* AssetsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FB2CC150C7119196A5D7BD0 /* AssetsView.swift */; };
+		8E1B972952638220E5BC752D /* WealthCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AD7742E34F2D759FE16F643 /* WealthCalculator.swift */; };
+		91CD5C51F363EA01709B3932 /* DomainModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C6324A3F9761121A9F0616D /* DomainModels.swift */; };
+		9D03CBDECCCD29492BE4EF6B /* QuoteProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63D47EF1F9D8CFB9364206E7 /* QuoteProvider.swift */; };
+		A786872EF035850DA2B10950 /* RecurringRuleProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3193CE2ED859261E2D61C342 /* RecurringRuleProcessor.swift */; };
+		BC7854256E4E7FF03E4E4908 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8148AAC8C3BA8EBDD229107 /* HistoryView.swift */; };
+		C6DD68603F00782AECC4CFE3 /* MOAComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABC1DCACAC7C331C8BACAC7B /* MOAComponents.swift */; };
+		D8BF829F8D356C9B6D58519C /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13FD9EC128B3055E6A857883 /* SettingsView.swift */; };
+		E5BABB72E4B4FAEF9BD4E40D /* MOAFormatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44A5ACDF0E3450EC769185E2 /* MOAFormatters.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8C59C05D39E3F17C87E3761D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7E85DBD6BA12970C296449FC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E8B0554743C420F45853E976;
+			remoteInfo = MOA;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0AD7742E34F2D759FE16F643 /* WealthCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WealthCalculator.swift; sourceTree = "<group>"; };
+		0FB2CC150C7119196A5D7BD0 /* AssetsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetsView.swift; sourceTree = "<group>"; };
+		13FD9EC128B3055E6A857883 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		1C6324A3F9761121A9F0616D /* DomainModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainModels.swift; sourceTree = "<group>"; };
+		3193CE2ED859261E2D61C342 /* RecurringRuleProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecurringRuleProcessor.swift; sourceTree = "<group>"; };
+		44A5ACDF0E3450EC769185E2 /* MOAFormatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MOAFormatters.swift; sourceTree = "<group>"; };
+		4A823A0711D3E1C6BD3AAEE3 /* MOAApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MOAApp.swift; sourceTree = "<group>"; };
+		63D47EF1F9D8CFB9364206E7 /* QuoteProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuoteProvider.swift; sourceTree = "<group>"; };
+		902C50FC36C045B47B647B4A /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		943C27BAEB3B5D2A8DC9BD47 /* WealthCalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WealthCalculatorTests.swift; sourceTree = "<group>"; };
+		A1341170567611EE04D1BA79 /* MOATests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MOATests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		ABC1DCACAC7C331C8BACAC7B /* MOAComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MOAComponents.swift; sourceTree = "<group>"; };
+		B6E9A52C8222F4EBD69A62ED /* MockQuoteProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockQuoteProvider.swift; sourceTree = "<group>"; };
+		D058B29B5E879072FA7290E9 /* MOAStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MOAStore.swift; sourceTree = "<group>"; };
+		E8148AAC8C3BA8EBDD229107 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		F57BF92955248544A43DEE5C /* MOA.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MOA.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F65B08985B964F72267F9F8D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1A1AE919C225E1AB1FD13794 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F57BF92955248544A43DEE5C /* MOA.app */,
+				A1341170567611EE04D1BA79 /* MOATests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3BFA8952DE2E879AF58ECC69 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				1C6324A3F9761121A9F0616D /* DomainModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		5AFE06200DA407652D0E7A0A /* History */ = {
+			isa = PBXGroup;
+			children = (
+				E8148AAC8C3BA8EBDD229107 /* HistoryView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		7D1D3BEB90CCCF287C02EA0A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				946C35BB22A5AB85B20369EE /* Assets */,
+				5AFE06200DA407652D0E7A0A /* History */,
+				DF0CCCF619239B2EFF097A4F /* Home */,
+				F1E95C2FB3D52A1555421EF9 /* Settings */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		8289267F497110AC1BDF01A1 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				D058B29B5E879072FA7290E9 /* MOAStore.swift */,
+				3193CE2ED859261E2D61C342 /* RecurringRuleProcessor.swift */,
+				0AD7742E34F2D759FE16F643 /* WealthCalculator.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		946C35BB22A5AB85B20369EE /* Assets */ = {
+			isa = PBXGroup;
+			children = (
+				0FB2CC150C7119196A5D7BD0 /* AssetsView.swift */,
+			);
+			path = Assets;
+			sourceTree = "<group>";
+		};
+		9AAA20D6CD63347D581A92B4 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				ABC1DCACAC7C331C8BACAC7B /* MOAComponents.swift */,
+				44A5ACDF0E3450EC769185E2 /* MOAFormatters.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		A09582DB315F0FD7816EF08D /* MOA */ = {
+			isa = PBXGroup;
+			children = (
+				F65B08985B964F72267F9F8D /* ContentView.swift */,
+				4A823A0711D3E1C6BD3AAEE3 /* MOAApp.swift */,
+				9AAA20D6CD63347D581A92B4 /* DesignSystem */,
+				3BFA8952DE2E879AF58ECC69 /* Models */,
+				F51889873480B2A73DE06957 /* Providers */,
+				8289267F497110AC1BDF01A1 /* Services */,
+				7D1D3BEB90CCCF287C02EA0A /* Views */,
+			);
+			path = MOA;
+			sourceTree = "<group>";
+		};
+		DF0CCCF619239B2EFF097A4F /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				902C50FC36C045B47B647B4A /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		E82DB1D9FC070500DDFD9A70 = {
+			isa = PBXGroup;
+			children = (
+				A09582DB315F0FD7816EF08D /* MOA */,
+				F5C2850AB84A9C6993DDB360 /* MOATests */,
+				1A1AE919C225E1AB1FD13794 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F1E95C2FB3D52A1555421EF9 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				13FD9EC128B3055E6A857883 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		F51889873480B2A73DE06957 /* Providers */ = {
+			isa = PBXGroup;
+			children = (
+				B6E9A52C8222F4EBD69A62ED /* MockQuoteProvider.swift */,
+				63D47EF1F9D8CFB9364206E7 /* QuoteProvider.swift */,
+			);
+			path = Providers;
+			sourceTree = "<group>";
+		};
+		F5C2850AB84A9C6993DDB360 /* MOATests */ = {
+			isa = PBXGroup;
+			children = (
+				943C27BAEB3B5D2A8DC9BD47 /* WealthCalculatorTests.swift */,
+			);
+			path = MOATests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8FEF03319A26EF40CB3E00A0 /* MOATests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4F90622A1229F504BCBE0BED /* Build configuration list for PBXNativeTarget "MOATests" */;
+			buildPhases = (
+				D8018BAF5B081658CB6823FC /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0D5F7FE729E1ED57CDA84E66 /* PBXTargetDependency */,
+			);
+			name = MOATests;
+			packageProductDependencies = (
+			);
+			productName = MOATests;
+			productReference = A1341170567611EE04D1BA79 /* MOATests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E8B0554743C420F45853E976 /* MOA */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 63CB0FF96581713D48F87AC5 /* Build configuration list for PBXNativeTarget "MOA" */;
+			buildPhases = (
+				F354B9B1920F9494DF72DDB2 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MOA;
+			packageProductDependencies = (
+			);
+			productName = MOA;
+			productReference = F57BF92955248544A43DEE5C /* MOA.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7E85DBD6BA12970C296449FC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					8FEF03319A26EF40CB3E00A0 = {
+						ProvisioningStyle = Automatic;
+					};
+					E8B0554743C420F45853E976 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 05C019F7D2AF33B921B6EDDD /* Build configuration list for PBXProject "MOA" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = E82DB1D9FC070500DDFD9A70;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1A1AE919C225E1AB1FD13794 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E8B0554743C420F45853E976 /* MOA */,
+				8FEF03319A26EF40CB3E00A0 /* MOATests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D8018BAF5B081658CB6823FC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7300A7E608E8D6C25DB0382A /* WealthCalculatorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F354B9B1920F9494DF72DDB2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				781031C99032247FD5649E48 /* AssetsView.swift in Sources */,
+				6E78F33FF267BA4B72611205 /* ContentView.swift in Sources */,
+				91CD5C51F363EA01709B3932 /* DomainModels.swift in Sources */,
+				BC7854256E4E7FF03E4E4908 /* HistoryView.swift in Sources */,
+				4B397F57FC85FA90160DCB15 /* HomeView.swift in Sources */,
+				3B85FEE4447CF8A69A377AE5 /* MOAApp.swift in Sources */,
+				C6DD68603F00782AECC4CFE3 /* MOAComponents.swift in Sources */,
+				E5BABB72E4B4FAEF9BD4E40D /* MOAFormatters.swift in Sources */,
+				56CD5453AD4BE45FF216BBB3 /* MOAStore.swift in Sources */,
+				063EF0B8877B7B108C161490 /* MockQuoteProvider.swift in Sources */,
+				9D03CBDECCCD29492BE4EF6B /* QuoteProvider.swift in Sources */,
+				A786872EF035850DA2B10950 /* RecurringRuleProcessor.swift in Sources */,
+				D8BF829F8D356C9B6D58519C /* SettingsView.swift in Sources */,
+				8E1B972952638220E5BC752D /* WealthCalculator.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0D5F7FE729E1ED57CDA84E66 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E8B0554743C420F45853E976 /* MOA */;
+			targetProxy = 8C59C05D39E3F17C87E3761D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4EA908580E0D816D6E023457 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.geonakim.MOATests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MOA.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MOA";
+			};
+			name = Release;
+		};
+		7E182D07B5856C473A6DE341 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "모아";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.geonakim.MOA;
+				PRODUCT_NAME = MOA;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		971E19E56947B3BFCD976554 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B0A87546A1BE82B43DD9ADCC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "모아";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.geonakim.MOA;
+				PRODUCT_NAME = MOA;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DF2F36F7D0B68C546C4239F8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		FCE828671036ABB95E7DA469 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.geonakim.MOATests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MOA.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MOA";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		05C019F7D2AF33B921B6EDDD /* Build configuration list for PBXProject "MOA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				971E19E56947B3BFCD976554 /* Debug */,
+				DF2F36F7D0B68C546C4239F8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4F90622A1229F504BCBE0BED /* Build configuration list for PBXNativeTarget "MOATests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FCE828671036ABB95E7DA469 /* Debug */,
+				4EA908580E0D816D6E023457 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		63CB0FF96581713D48F87AC5 /* Build configuration list for PBXNativeTarget "MOA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B0A87546A1BE82B43DD9ADCC /* Debug */,
+				7E182D07B5856C473A6DE341 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7E85DBD6BA12970C296449FC /* Project object */;
+}
